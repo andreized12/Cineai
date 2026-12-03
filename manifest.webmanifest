@@ -1,0 +1,13 @@
+{
+  "name": "CineAI — movie, series & anime finder",
+  "short_name": "CineAI",
+  "description": "Describe a movie, series or anime in any language and AI finds it.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

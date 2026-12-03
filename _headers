@@ -1,0 +1,12 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/icon.svg
+  Cache-Control: public, max-age=604800
+
+/yt
+  Access-Control-Allow-Origin: *
+
+/yt.html
+  Access-Control-Allow-Origin: *
